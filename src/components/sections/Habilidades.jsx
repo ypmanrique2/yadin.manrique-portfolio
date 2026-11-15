@@ -33,6 +33,7 @@ const dataCloud = [
     { name: "Kafka / Event-Driven", level: 4 },
     { name: "RabbitMQ / AMQP", level: 3 },
     { name: "Caffeine / Spring Cache", level: 3 },
+    { name: "Redis / Upstash (TLS)", level: 4 },
     { name: "OpenTelemetry / OTLP", level: 3 },
     { name: "Keycloak / NextAuth (IAM)", level: 3 },
     { name: "SQLite / Express / REST", level: 4 },
@@ -51,11 +52,11 @@ const tagGroups = [
     },
     {
         title: "Cloud · Infra · Seguridad",
-            tags: ["Kafka KRaft", "RabbitMQ / AMQP", "Caffeine", "OpenTelemetry / OTLP", "SSE", "Docker / Kubernetes (k3d)", "Kustomize", "SealedSecrets (kubeseal)", "GHCR", "GitHub Actions", "Jenkins", "Render", "Fly.io", "GCP", "Azure", "Aiven", "OCI", "Keycloak", "NextAuth", "JWT", "RBAC", "IAM", "Multi-Tenancy", "IDOR", "Rate Limiting", "Prometheus", "Grafana", "Elasticsearch", "Kibana", "Micrometer", "JasperReports", "Spring Modulith", "Spring Security", "Transactional Outbox", "DLT", "Resilience4j", "Testcontainers", "Virtual Threads", "X-Tenant-ID", "OpenPay", "DIAN e-Invoicing", "Mockito", "JUnit 5", "Jupiter", "Secrets Scanning", "Secret Management", "OWASP LLM Top 10", "LLM Safety", "Prompt Injection Detection", "Output Validation", "Sensitive Data Redaction", "SAST / SCA"],
+            tags: ["Kafka KRaft", "RabbitMQ / AMQP", "Caffeine", "OpenTelemetry / OTLP", "SSE", "Docker / Kubernetes (k3d)", "Kustomize", "SealedSecrets (kubeseal)", "GHCR", "GitHub Actions", "Jenkins", "Render", "Fly.io", "GCP", "Azure", "Aiven", "OCI", "Keycloak", "NextAuth", "JWT", "RBAC", "IAM", "Multi-Tenancy", "IDOR", "Rate Limiting", "Prometheus", "Grafana", "Elasticsearch", "Kibana", "Micrometer", "JasperReports", "Spring Modulith", "Spring Security", "Transactional Outbox", "DLT", "Resilience4j", "Testcontainers", "Virtual Threads", "X-Tenant-ID", "OpenPay", "DIAN e-Invoicing", "Mockito", "JUnit 5", "Jupiter", "Secrets Scanning", "Secret Management", "OWASP LLM Top 10", "LLM Safety", "Prompt Injection Detection", "Output Validation", "Sensitive Data Redaction", "SAST / SCA", "Redis", "Upstash Redis (TLS)", "Semantic Cache L1", "LLM Latency Optimization", "GxP / ALCOA+"],
     },
     {
         title: "Frontend · IA · Ecosistema",
-        tags: ["TailwindCSS", "WordPress/ACF Pro", "RxJS", "NgRX", "Vite", "esbuild", "Redux", "SSR", "MCP", "LLM", "AI", "Agentic AI", "AI Assistant", "LLM orchestration", "RAG", "Vector Search", "LLM Guardrails", "Gemini", "Groq", "OpenRouter", "EmailJS", "SEO", "CORS", "Firebase Auth", "Route Guards", "Responsive Design", "Semantic HTML", "Accessibility", "Security Hardening", "GitHub Pages", "Data Visualization", "Dashboard", "CRM", "Business Process Digitalization", "Excel", "Clean Code", "Secure Coding", "Input Validation", "State Management", "Performance Optimization", "JavaScript", "HTML5", "CSS3", "AJAX", "jQuery", "Hooks", "Security Nonces", "Jasmine / Karma"],
+        tags: ["TailwindCSS", "WordPress/ACF Pro", "RxJS", "NgRX", "Vite", "esbuild", "Redux", "SSR", "MCP", "LLM", "AI", "Agentic AI", "AI Assistant", "LLM orchestration", "RAG", "Vector Search", "LLM Guardrails", "Gemini", "Groq", "OpenRouter", "Groq LPU", "EmailJS", "SEO", "CORS", "Firebase Auth", "Route Guards", "Responsive Design", "Semantic HTML", "Accessibility", "Security Hardening", "GitHub Pages", "Data Visualization", "Dashboard", "CRM", "Business Process Digitalization", "Excel", "Clean Code", "Secure Coding", "Input Validation", "State Management", "Performance Optimization", "JavaScript", "HTML5", "CSS3", "AJAX", "jQuery", "Hooks", "Security Nonces", "Jasmine / Karma"],
     },
 ];
 

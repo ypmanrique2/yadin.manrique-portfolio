@@ -822,7 +822,7 @@
             <b>Spring Modulith + Hexagonal Architecture + DDD + Virtual Threads</b>, <b>Kafka 3.9.2 KRaft</b> with
             atomic Transactional Outbox, DLT, and eventId deduplication (at-least-once with idempotent consumption, exactly-once effect), <b>Resilience4j</b>,
             <b>MongoDB ACID + Mongock</b>, and <b>Spring Security</b> with JWT, tenant-scoped RBAC, rate limiting, CORS
-            allowlist, and anti-IDOR protections validated via Testcontainers. AI assistant with multi-LLM orchestration (Gemini Flash Lite, Groq, OpenRouter) via an automatic failover chain, RAG with embeddings and native MongoDB vector search, and anti-hallucination guardrails (anti-PII input validation with per-tenant rate limiting, context-anchored output validation and an honest fallback), integrated through Model Context Protocol (MCP).</p>
+            allowlist, and anti-IDOR protections validated via Testcontainers. AI assistant with multi-LLM orchestration (Gemini Flash Lite, Groq, OpenRouter) via an automatic failover chain, RAG with embeddings and native MongoDB vector search, and anti-hallucination guardrails (anti-PII input validation with per-tenant rate limiting, context-anchored output validation and an honest fallback), integrated through Model Context Protocol (MCP). I optimized the AI assistant with an L1 cache on Upstash Redis (TLS) and a Groq LPU → Gemini → OpenRouter chain: 2.1–4.0s down to ~420–650ms on miss and <45ms on hit.</p>
           <div class="chips"><span class="chip accent">Java 25</span><span class="chip accent">Spring Boot
               3.5.16</span><span class="chip accent">Spring Modulith</span><span class="chip accent">Kafka
               3.9.2</span><span class="chip accent">Angular 21</span><span class="chip">MongoDB</span><span
@@ -835,7 +835,7 @@
               class="chip">JWT</span><span class="chip">Clean Architecture</span><span class="chip">IDOR</span><span
               class="chip">EDA</span><span
               class="chip">Docker</span><span class="chip">k3d</span><span class="chip">Testcontainers</span><span class="chip">Mockito</span><span class="chip">JUnit 5</span><span class="chip">Jupiter</span><span
-              class="chip">GitHub Actions</span><span class="chip">Read-only GraphQL (Spring for GraphQL)</span><span class="chip">SEO AI First</span><span class="chip">AI</span><span class="chip">LLM</span><span class="chip">Agentic AI</span><span class="chip">AI Assistant</span><span class="chip">LLM orchestration</span><span class="chip">RAG</span><span class="chip">Vector Search</span><span class="chip">LLM Guardrails</span><span class="chip">Gemini</span><span class="chip">Groq</span><span class="chip">OpenRouter</span><span class="chip">MCP</span></div>
+              class="chip">GitHub Actions</span><span class="chip">Read-only GraphQL (Spring for GraphQL)</span><span class="chip">SEO AI First</span><span class="chip">AI</span><span class="chip">LLM</span><span class="chip">Agentic AI</span><span class="chip">AI Assistant</span><span class="chip">LLM orchestration</span><span class="chip">RAG</span><span class="chip">Vector Search</span><span class="chip">LLM Guardrails</span><span class="chip">Gemini</span><span class="chip">Groq</span><span class="chip">OpenRouter</span><span class="chip">MCP</span><span class="chip">Redis</span><span class="chip">Upstash Redis (TLS)</span><span class="chip">Semantic Cache L1</span><span class="chip">LLM Latency Optimization</span><span class="chip">Groq LPU</span><span class="chip">GxP / ALCOA+</span></div>
           <a class="link" href="https://yadinstore-frontend.onrender.com/" target="_blank"
             rel="noopener">yadinstore-frontend.onrender.com →</a>
         </article>
@@ -851,7 +851,7 @@
             guards/interceptors, <b>multi-tenant isolation via X-Tenant-ID</b>, and administrative access via
             <b>ephemeral single-use tokens</b> avoiding client-side credential storage. Consumes hardened Spring Boot
             APIs with rate limiting, strict CORS, and anti-IDOR safeguards; architected as a deployable <b>remote
-               MFE</b>. AI assistant with multi-LLM orchestration (Gemini Flash Lite, Groq, OpenRouter) via an automatic failover chain, RAG with embeddings and native MongoDB vector search, and anti-hallucination guardrails (anti-PII input validation with per-tenant rate limiting, context-anchored output validation and an honest fallback), integrated through Model Context Protocol (MCP).</p>
+               MFE</b>. AI assistant with multi-LLM orchestration (Gemini Flash Lite, Groq, OpenRouter) via an automatic failover chain, RAG with embeddings and native MongoDB vector search, and anti-hallucination guardrails (anti-PII input validation with per-tenant rate limiting, context-anchored output validation and an honest fallback), integrated through Model Context Protocol (MCP). I optimized the AI assistant with an L1 cache on Upstash Redis (TLS) and a Groq LPU → Gemini → OpenRouter chain: 2.1–4.0s down to ~420–650ms on miss and <45ms on hit.</p>
           <div class="chips"><span class="chip accent">Angular 21</span><span class="chip accent">TypeScript</span><span
               class="chip accent">Signals</span><span class="chip">Nx</span><span class="chip">Module
               Federation</span><span class="chip">Spring Security</span><span class="chip">JWT</span><span
@@ -865,7 +865,7 @@
               Architecture</span><span class="chip">OWASP</span><span class="chip">IDOR</span><span
               class="chip">EDA</span><span
               class="chip">Docker</span><span class="chip">k3d</span><span class="chip">Testcontainers</span><span class="chip">Mockito</span><span class="chip">JUnit 5</span><span class="chip">Jupiter</span><span
-              class="chip">GitHub Actions</span><span class="chip">Read-only GraphQL (Spring for GraphQL)</span><span class="chip">SEO AI First</span><span class="chip">human-in-the-loop</span><span class="chip">SEO organic</span><span class="chip">AI</span><span class="chip">LLM</span><span class="chip">Agentic AI</span><span class="chip">AI Assistant</span><span class="chip">LLM orchestration</span><span class="chip">RAG</span><span class="chip">Vector Search</span><span class="chip">LLM Guardrails</span><span class="chip">Gemini</span><span class="chip">Groq</span><span class="chip">OpenRouter</span><span class="chip">MCP</span></div>
+              class="chip">GitHub Actions</span><span class="chip">Read-only GraphQL (Spring for GraphQL)</span><span class="chip">SEO AI First</span><span class="chip">human-in-the-loop</span><span class="chip">SEO organic</span><span class="chip">AI</span><span class="chip">LLM</span><span class="chip">Agentic AI</span><span class="chip">AI Assistant</span><span class="chip">LLM orchestration</span><span class="chip">RAG</span><span class="chip">Vector Search</span><span class="chip">LLM Guardrails</span><span class="chip">Gemini</span><span class="chip">Groq</span><span class="chip">OpenRouter</span><span class="chip">MCP</span><span class="chip">Redis</span><span class="chip">Upstash Redis (TLS)</span><span class="chip">Semantic Cache L1</span><span class="chip">LLM Latency Optimization</span><span class="chip">Groq LPU</span><span class="chip">GxP / ALCOA+</span></div>
           <a class="link" href="https://yadinstore-admin.onrender.com/" target="_blank"
             rel="noopener">yadinstore-admin.onrender.com
             →</a>
@@ -889,7 +889,7 @@
             introspection in prod. I run it cost-aware: if the monitor shows OFFLINE or <b>Elasticsearch</b> LOCAL ONLY
             in yellow — that is the free tier, not a bug. With this project I demonstrate my ability to operate
             <b>business-critical distributed systems in production</b>, connecting hexagonal architecture, resilient
-            messaging, hardened security and enterprise-grade observability. AI assistant with multi-LLM orchestration (Gemini Flash Lite, Groq, OpenRouter) via an automatic failover chain, RAG with embeddings and native MongoDB vector search, and anti-hallucination guardrails (anti-PII input validation with per-tenant rate limiting, context-anchored output validation and an honest fallback), integrated through Model Context Protocol (MCP).</p>
+            messaging, hardened security and enterprise-grade observability. AI assistant with multi-LLM orchestration (Gemini Flash Lite, Groq, OpenRouter) via an automatic failover chain, RAG with embeddings and native MongoDB vector search, and anti-hallucination guardrails (anti-PII input validation with per-tenant rate limiting, context-anchored output validation and an honest fallback), integrated through Model Context Protocol (MCP). I optimized the AI assistant with an L1 cache on Upstash Redis (TLS) and a Groq LPU → Gemini → OpenRouter chain: 2.1–4.0s down to ~420–650ms on miss and <45ms on hit.</p>
           <div class="chips"><span class="chip accent">Java 25</span><span class="chip accent">Spring Boot
               3.5.16</span><span class="chip accent">Spring Modulith</span><span class="chip accent">Kafka
               3.9.2</span><span class="chip accent">MongoDB</span><span class="chip">Hexagonal Architecture</span><span
@@ -903,7 +903,7 @@
               class="chip">Jenkinsfile</span><span class="chip">Pipeline as Code</span><span
               class="chip">DinD</span><span class="chip">Grafana 10.4.3</span><span class="chip">Prometheus</span><span
               class="chip">Elasticsearch 8.15.3</span><span class="chip">Kibana 8.15.3</span><span
-              class="chip">Micrometer</span><span class="chip">JasperReports</span><span class="chip">Render</span><span class="chip">Virtual Threads</span><span class="chip">Read-only GraphQL (Spring for GraphQL)</span><span class="chip">AI</span><span class="chip">LLM</span><span class="chip">Agentic AI</span><span class="chip">AI Assistant</span><span class="chip">LLM orchestration</span><span class="chip">RAG</span><span class="chip">Vector Search</span><span class="chip">LLM Guardrails</span><span class="chip">Gemini</span><span class="chip">Groq</span><span class="chip">OpenRouter</span><span class="chip">MCP</span>
+              class="chip">Micrometer</span><span class="chip">JasperReports</span><span class="chip">Render</span><span class="chip">Virtual Threads</span><span class="chip">Read-only GraphQL (Spring for GraphQL)</span><span class="chip">AI</span><span class="chip">LLM</span><span class="chip">Agentic AI</span><span class="chip">AI Assistant</span><span class="chip">LLM orchestration</span><span class="chip">RAG</span><span class="chip">Vector Search</span><span class="chip">LLM Guardrails</span><span class="chip">Gemini</span><span class="chip">Groq</span><span class="chip">OpenRouter</span><span class="chip">MCP</span><span class="chip">Redis</span><span class="chip">Upstash Redis (TLS)</span><span class="chip">Semantic Cache L1</span><span class="chip">LLM Latency Optimization</span><span class="chip">Groq LPU</span><span class="chip">GxP / ALCOA+</span>
           </div>
           <a class="link" href="https://yadinstore-jenkins-obs-live.onrender.com/jenkins-dashboard.html" target="_blank"
             rel="noopener">yadinstore-jenkins-obs-live.onrender.com/jenkins-dashboard →</a>
@@ -1141,6 +1141,8 @@
               Advanced</span></div>
           <div class="ats-skill-row"><span>RabbitMQ / AMQP</span><span class="level">●●●○○ Intermediate</span></div>
           <div class="ats-skill-row"><span>Caffeine / Spring Cache</span><span class="level">●●●○○ Intermediate</span></div>
+          <div class="ats-skill-row"><span>Redis / Upstash (TLS Serverless)</span><span class="level">●●●●○
+              Advanced</span></div>
           <div class="ats-skill-row"><span>OpenTelemetry / OTLP</span><span class="level">●●●○○ Intermediate</span></div>
           <div class="ats-skill-row"><span>Keycloak / NextAuth (IAM)</span><span class="level">●●●○○ Intermediate</span>
           </div>
@@ -1170,6 +1172,7 @@
           <h4>Cloud · Infrastructure · Security</h4>
           <div class="ats-tags">
             <span class="ats-tag">RabbitMQ / AMQP</span><span class="ats-tag">Caffeine</span><span class="ats-tag">OpenTelemetry / OTLP</span>
+            <span class="ats-tag accent">Redis</span><span class="ats-tag accent">Upstash Redis (TLS)</span><span class="ats-tag">Semantic Cache L1</span><span class="ats-tag accent">LLM Latency Optimization</span><span class="ats-tag">Groq LPU</span><span class="ats-tag">GxP / ALCOA+</span>
             <span class="ats-tag accent">Kafka KRaft</span><span class="ats-tag accent">SSE</span><span
               class="ats-tag accent">Docker / Kubernetes (k3d)</span><span class="ats-tag accent">GitHub
               Actions</span><span class="ats-tag accent">Jenkins</span><span class="ats-tag accent">Render</span><span

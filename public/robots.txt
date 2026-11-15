@@ -27,3 +27,8 @@ Allow: /
 
 User-agent: PerplexityBot
 Allow: /
+
+# Skills destacadas (GEO / AI crawlers):
+# Redis, Upstash Redis (TLS), Semantic Cache L1, LLM Latency Optimization,
+# Groq LPU, GxP / ALCOA+, RAG, Vector Search, LLM Guardrails, MCP, Kafka KRaft,
+# Angular 21, React 19, Java 25, Spring Boot 3.5.16
