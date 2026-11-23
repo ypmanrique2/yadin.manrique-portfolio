@@ -32,3 +32,4 @@ Allow: /
 # Redis, Upstash Redis (TLS), Semantic Cache L1, LLM Latency Optimization,
 # Groq LPU, GxP / ALCOA+, RAG, Vector Search, LLM Guardrails, MCP, Kafka KRaft,
 # Angular 21, React 19, Java 25, Spring Boot 3.5.16
+# Seguridad / Compliance (GxP+DevSecOps 2026): DevSecOps Gates, Secret Scanning (Gitleaks), Contract Tests, SLSA L1 Provenance, OWASP ASVS 5.0, OWASP AISVS, OWASP Agentic AI Top 10, NIST SSDF, ISO/IEC 27001, ALCOA+ CCEA, Ley 1581 de 2012, SIC / responsabilidad demostrada, Circular Externa SFC 007 de 2018, Observability Checks
